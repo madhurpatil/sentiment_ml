@@ -1,0 +1,11 @@
+id,journal_text,ambience_type,duration_min,sleep_hours,energy_level,stress_level,time_of_day,previous_day_mood,face_emotion_hint,reflection_quality
+101,I feel tired and distracted,home,20,5,2,4,morning,sad,neutral,low
+102,Feeling motivated and energetic,office,45,7,5,1,afternoon,happy,happy,high
+103,I am confused and unsure,cafe,30,6,3,3,evening,neutral,neutral,medium
+104,Too much stress from work,office,60,4,2,5,afternoon,anxious,angry,high
+105,Feeling calm and relaxed,park,25,8,4,1,evening,happy,calm,high
+106,Not feeling great today,home,15,5,2,4,night,sad,sad,low
+107,I feel okay just normal,home,20,6,3,2,morning,neutral,neutral,low
+108,Excited for new project,office,40,7,5,1,afternoon,happy,happy,high
+109,I feel low and tired,home,20,4,2,4,evening,sad,sad,medium
+110,Overwhelmed and anxious,office,50,3,1,5,afternoon,anxious,neutral,high

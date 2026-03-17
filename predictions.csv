@@ -1,0 +1,11 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do
+101,sad,4,0.51,1,box_breathing,now
+102,happy,2,0.73,0,deep_work,now
+103,neutral,4,0.38,1,movement,later_today
+104,anxious,5,0.75,0,box_breathing,now
+105,calm,2,0.66,0,deep_work,now
+106,anxious,4,0.47,1,box_breathing,now
+107,neutral,2,0.63,0,movement,later_today
+108,happy,2,0.74,0,deep_work,now
+109,sad,4,0.62,0,box_breathing,now
+110,anxious,4,0.77,0,box_breathing,now

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container result-card">
+
+    <h2> Emotional Analysis</h2>
+
+    <div class="result-box">
+        <b>Emotion:</b> {{ emotion }}
+    </div>
+
+    <div class="result-box">
+        <b>Intensity:</b> {{ intensity }} / 5
+    </div>
+
+    <div class="result-box">
+        <b>Confidence:</b> {{ confidence }}
+        
+        <!-- FIXED PROGRESS BAR -->
+        <div class="bar">
+            <div class="bar-fill" style="width: {{ (confidence|float * 100)|round(0) }}%"></div>
+        </div>
+    </div>
+
+    <div class="result-box">
+        <b>Uncertain:</b> 
+        {% if uncertain == 1 %}
+            Yes ⚠️
+        {% else %}
+            No ✅
+        {% endif %}
+    </div>
+
+    <h3> Recommendation</h3>
+
+    <div class="result-box">
+        <b>What to do:</b> {{ action }}
+    </div>
+
+    <div class="result-box">
+        <b>When:</b> {{ timing }}
+    </div>
+
+    <br>
+
+    <a href="/">
+        <button type="button">Analyze Again</button>
+    </a>
+
+</div>
+
+</body>
+</html>

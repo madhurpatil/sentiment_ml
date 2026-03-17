@@ -1,0 +1,16 @@
+id,journal_text,ambience_type,duration_min,sleep_hours,energy_level,stress_level,time_of_day,previous_day_mood,face_emotion_hint,reflection_quality,emotional_state,intensity
+1,I feel tired and unmotivated today,home,30,5,2,4,morning,sad,neutral,low,sad,4
+2,Feeling great and productive,office,45,7,5,1,afternoon,happy,happy,high,happy,2
+3,Not sure what I am feeling just blank,home,20,6,3,3,evening,neutral,neutral,medium,neutral,3
+4,I am stressed about work deadlines,office,60,4,2,5,afternoon,anxious,anxious,high,anxious,5
+5,Had a calm and peaceful day,park,25,8,4,1,evening,happy,calm,high,calm,2
+6,Feeling anxious and restless,home,30,5,2,4,night,anxious,anxious,medium,anxious,4
+7,I feel okay nothing special,cafe,15,6,3,2,morning,neutral,neutral,low,neutral,2
+8,Very excited about new opportunities,office,40,7,5,1,afternoon,happy,happy,high,happy,3
+9,I feel low and tired,home,20,4,2,4,evening,sad,sad,low,sad,4
+10,Too much stress and pressure,office,50,3,1,5,afternoon,anxious,angry,high,anxious,5
+11,Feeling relaxed and calm,home,30,8,4,1,night,calm,calm,high,calm,1
+12,I am confused and overwhelmed,office,45,5,2,4,afternoon,anxious,neutral,medium,anxious,4
+13,Happy and energetic today,park,35,7,5,1,morning,happy,happy,high,happy,2
+14,Feeling down and sad,home,25,4,2,4,evening,sad,sad,medium,sad,4
+15,I am okay just normal,home,20,6,3,2,afternoon,neutral,neutral,low,neutral,2

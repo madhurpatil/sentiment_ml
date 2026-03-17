@@ -1,0 +1,112 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN CARD */
+.container {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    width: 420px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* TITLE */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* LABELS */
+label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 100%;
+    height: 110px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    resize: none;
+    font-size: 14px;
+}
+
+/* INPUT + SELECT */
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    margin: 6px 0 14px 0;
+    font-size: 14px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4f46e5;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+/* RESULT STYLING */
+.result-card {
+    text-align: center;
+}
+
+.result-box {
+    background: #f9fafb;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+/* CONFIDENCE BAR */
+.bar {
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.bar-fill {
+    height: 100%;
+    background: #4f46e5;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+}

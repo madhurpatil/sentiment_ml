@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ArvyaX Emotion AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🧠 Emotion Intelligence System</h2>
+
+    <form action="/analyze" method="POST">
+
+        <label>Your Reflection</label>
+        <textarea name="text" placeholder="Write your thoughts..."></textarea>
+
+        <label>Sleep Hours</label>
+        <input type="number" name="sleep" min="0" max="12" required>
+
+        <label>Stress Level (1–5)</label>
+        <input type="number" name="stress" min="1" max="5" required>
+
+        <label>Energy Level (1–5)</label>
+        <input type="number" name="energy" min="1" max="5" required>
+
+        <label>Time of Day</label>
+        <select name="time">
+            <option>morning</option>
+            <option>afternoon</option>
+            <option>evening</option>
+            <option>night</option>
+        </select>
+
+        <button type="submit">Analyze State</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
